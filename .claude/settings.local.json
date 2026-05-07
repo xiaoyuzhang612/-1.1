@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(pip install *)",
+      "Bash(python *)",
+      "Bash(npm install *)",
+      "Bash(npx react-scripts *)",
+      "Bash(BROWSER=none npm start)",
+      "Bash(curl -s http://localhost:5000/api/drugs)",
+      "Bash(curl -s http://localhost:5000/api/family)",
+      "Bash(curl -s http://localhost:3000/api/drugs)",
+      "Bash(PORT=3000 npx react-scripts start)",
+      "Bash(netstat -ano)",
+      "Bash(PORT=3001 npx react-scripts start)",
+      "Bash(PORT=3001 timeout 45 npx react-scripts start)",
+      "WebSearch",
+      "WebFetch(domain:siliconflow.cn)",
+      "WebFetch(domain:open.bigmodel.cn)",
+      "Bash(curl -s -w '\\\\nHTTP:%{http_code}\\\\n' https://api.xiaomimimo.com/v1/chat/completions -H 'Authorization: Bearer sk-cbms4r55bvo4bvft3wf3goan3id4roo1yk6uo5tfat6m2nkv' -H 'Content-Type: application/json' -d '{\"model\":\"__TRACKED_VAR__\",\"messages\":[{\"role\":\"user\",\"content\":\"hi\"}],\"max_tokens\":10}')",
+      "Bash(curl *)",
+      "Bash(npm run *)",
+      "Bash(PYTHONIOENCODING=utf-8 python app.py)"
+    ]
+  }
+}
